@@ -1,0 +1,25 @@
+body {
+  margin: 20px;
+}
+
+.card {
+  display: flex;
+  justify-content: space-around;
+  background-color: #ddebf8;
+  color: #2b2839;
+  padding: 20px;
+  border-radius: 10px;
+  width: 400px;
+  margin: 0 auto;
+  border-bottom: 10px solid #d8cefe;
+}
+
+.avatar {
+  width: 100px;
+
+}
+
+.details {
+  display: block;
+  text-align: center;
+}
